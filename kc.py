@@ -9,7 +9,7 @@ def main():
 
     # Header Tabel
     print("\n" + "="*95)
-    print(f"{'DATABASE PRESENSI MAHASISWA - STITEK BONTANG':^95}")
+    print(f"{'DATA PRESENSI MAHASISWA':^95}")
     print("="*95)
     print(f"{'NAMA':<20} | {'ABSEN':<10} | {'TUGAS':<15} | {'STATUS':<12} | {'GRADE':<8} | {'KETERANGAN'}")
     print("-" * 95)
@@ -27,7 +27,7 @@ def main():
 
         keterangan = "Mahasiswa Disiplin" if (mhs["kehadiran"] == "Tinggi" and mhs["tugas"] == "Lengkap") else "-"
 
-        # FITUR TAMBAHAN: Klasifikasi Grade Berdasarkan Nilai Persentase [cite: 38, 44]
+        # FITUR TAMBAHAN: Klasifikasi Grade
         if mhs["persen"] >= 90:
             grade = "A"
         elif mhs["persen"] >= 70:
